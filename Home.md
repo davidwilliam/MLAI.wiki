@@ -14,6 +14,5 @@ Welcome to the MLAI gem Wiki! This Wiki serves as the central resource for learn
 - [Working with CSV Datasets](https://github.com/davidwilliam/MLAI/wiki/Working-with-CSV-Datasets)
 - [Benchmarking with Python](https://github.com/davidwilliam/MLAI/wiki/Benchmarking-with-Python)
 - [Observations on Benchmarking](https://github.com/davidwilliam/MLAI/wiki/Observations-on-Benchmarking)
-- [Advanced Topics](https://github.com/davidwilliam/MLAI/wiki/Advanced-Topics)
 
 This Wiki is continually updated with new content and examples, so be sure to check back often. If you have any questions or contributions, feel free to reach out via the project's [GitHub repository](https://github.com/davidwilliam/MLAI).
